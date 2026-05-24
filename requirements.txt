@@ -1,0 +1,13 @@
+# Runtime + verification dependencies for the NLP 2026 IMDb sentiment project
+# Python 3.10+ recommended.
+pandas
+scikit-learn
+datasets
+vaderSentiment
+tqdm
+fpdf
+numpy
+scipy
+Pillow
+python-pptx
+playwright
